@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "weather-qwen": {
+      "command": "E:/Repos/Qwen Chatbot/.venv/Scripts/python.exe",
+      "args": ["E:/Repos/Qwen Chatbot/mcp_server.py"]
+    }
+  }
+}
